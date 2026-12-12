@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: nivaran-jyotish
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /api/config
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: TRUST_PROXY
+        value: "1"
+      # नीचे की keys Render डैशबोर्ड में भरें (कोड/Git में कभी नहीं)
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: RAZORPAY_KEY_ID
+        sync: false
+      - key: RAZORPAY_KEY_SECRET
+        sync: false
+      - key: ADMIN_TOKEN
+        generateValue: true

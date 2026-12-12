@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>निवारण ज्योतिष केंद्र | Nivaran Jyotish Kendra – ऑनलाइन वैदिक ज्योतिष परामर्श</title>
+  <meta name="description" content="निवारण ज्योतिष केंद्र, लखीमपुर खीरी – ज्योतिषाचार्य विवेक मिश्रा से जन्मकुंडली विश्लेषण, विवाह, करियर, ग्रहदोष उपाय एवं ऑनलाइन परामर्श। 12+ वर्षों का अनुभव। Online Vedic astrology consultation for India and abroad.">
+  <meta name="theme-color" content="#0b0a1f">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔮</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Noto+Sans+Devanagari:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="brand" href="#top"><span class="brand-icon">🔮</span><span data-i18n="brand">निवारण ज्योतिष केंद्र</span></a>
+    <nav aria-label="Main">
+      <a href="#about" data-i18n="nav_about">परिचय</a>
+      <a href="#services" data-i18n="nav_services">सेवाएँ</a>
+      <a href="#fees" data-i18n="nav_fees">परामर्श शुल्क</a>
+      <a href="#ai" data-i18n="nav_ai">निःशुल्क AI सहायक</a>
+      <a href="#faq" data-i18n="nav_faq">सवाल-जवाब</a>
+      <a href="#contact" data-i18n="nav_contact">संपर्क</a>
+    </nav>
+    <div class="nav-tools">
+      <button id="langBtn" class="pill" type="button" aria-label="Change language">EN</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wheel-wrap" aria-hidden="true"><div class="om">ॐ</div><div id="wheel" class="wheel"></div></div>
+      <p class="eyebrow" data-i18n="hero_eyebrow">वैदिक ज्योतिष · भारत व विदेश में ऑनलाइन परामर्श</p>
+      <h1 data-i18n="hero_title">निवारण ज्योतिष केंद्र</h1>
+      <p class="lead" data-i18n="hero_sub">अनुभवी मार्गदर्शन, विस्तृत कुंडली विश्लेषण और आपकी समस्या के अनुसार व्यावहारिक ज्योतिषीय उपाय।</p>
+      <div class="cta">
+        <a class="btn primary" href="#fees" data-i18n="hero_cta1">परामर्श बुक करें</a>
+        <a class="btn ghost" id="heroWa" href="#contact" data-i18n="hero_cta2">WhatsApp पर संपर्क करें</a>
+      </div>
+      <ul class="trust">
+        <li><b>12+</b> <span data-i18n="t_years">वर्षों का अनुभव</span></li>
+        <li><b>M.A.</b> <span data-i18n="t_deg">ज्योतिष</span></li>
+        <li><b>11</b> <span data-i18n="t_serv">सेवाएँ</span></li>
+        <li><b>🌍</b> <span data-i18n="t_world">भारत व विदेश</span></li>
+      </ul>
+    </section>
+
+    <section id="about" class="card wide">
+      <h2 data-i18n="about_title">संस्थापक एवं मुख्य ज्योतिषाचार्य</h2>
+      <div class="about">
+        <div class="avatar" aria-hidden="true">🕉️</div>
+        <div>
+          <h3 data-i18n="founder">विवेक मिश्रा</h3>
+          <ul class="facts">
+            <li><b data-i18n="q_label">योग्यता:</b> <span data-i18n="q_val">एम.ए. ज्योतिष एवं ज्योतिष संबंधी डिप्लोमा प्रमाणपत्र।</span></li>
+            <li><b data-i18n="e_label">अनुभव:</b> <span data-i18n="e_val">12 वर्षों से अधिक।</span></li>
+            <li><b data-i18n="s_label">विशेषता:</b> <span data-i18n="s_val">वैदिक ज्योतिष पर आधारित विस्तृत कुंडली विश्लेषण, अनुभवी मार्गदर्शन एवं समस्या के अनुसार व्यावहारिक ज्योतिषीय उपाय।</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="wide">
+      <h2 class="center" data-i18n="serv_title">प्रमुख सेवाएँ</h2>
+      <div id="servGrid" class="serv-grid"></div>
+    </section>
+
+    <section id="fees" class="wide">
+      <h2 class="center" data-i18n="fees_title">परामर्श शुल्क</h2>
+      <p class="center hint" data-i18n="fees_sub">एक बार का शुल्क, कोई सब्सक्रिप्शन नहीं। कार्ड / UPI / नेटबैंकिंग से सुरक्षित भुगतान।</p>
+      <div id="plans" class="plans"></div>
+      <p id="payNote" class="center hint"></p>
+
+      <div id="bookForm" class="card wide" hidden>
+        <h3 data-i18n="book_title">भुगतान सफल! अपना जन्म विवरण भेजें</h3>
+        <form id="consultForm" class="grid3">
+          <label><span data-i18n="f_name">नाम</span><input name="name" required maxlength="80" autocomplete="name"></label>
+          <label><span data-i18n="f_gender">लिंग</span>
+            <select name="gender"><option value="" data-i18n="sel">चुनें</option><option value="male" data-i18n="male">पुरुष</option><option value="female" data-i18n="female">महिला</option><option value="other" data-i18n="other">अन्य</option></select></label>
+          <label><span data-i18n="f_phone">मोबाइल / WhatsApp नंबर</span><input name="phone" required type="tel" maxlength="20" autocomplete="tel" placeholder="+91 …"></label>
+          <label><span data-i18n="f_date">जन्म तिथि</span><input name="date" type="date" required></label>
+          <label><span data-i18n="f_time">जन्म समय (स्थानीय)</span><input name="time" type="time"></label>
+          <label><span data-i18n="f_place">जन्म स्थान (शहर, देश)</span><input name="place" maxlength="100" placeholder="Lakhimpur Kheri, India"></label>
+          <label><span data-i18n="f_email">ईमेल (वैकल्पिक)</span><input name="email" type="email" maxlength="100" autocomplete="email"></label>
+          <label class="span2"><span data-i18n="f_topics">किन विषयों पर जानना चाहते हैं?</span><input name="topics" maxlength="300" data-i18n-ph="topics_ph" placeholder="जैसे: विवाह, करियर"></label>
+          <label class="span3"><span data-i18n="f_question">आपका प्रश्न / समस्या</span><textarea name="question" rows="3" maxlength="1500"></textarea></label>
+          <label class="span3" id="addrWrap" hidden><span data-i18n="f_address">डाक का पता (हस्तलिखित कुंडली भेजने हेतु)</span><textarea name="address" rows="2" maxlength="400"></textarea></label>
+          <div class="span3"><button class="btn primary" data-i18n="submit_details">विवरण भेजें</button></div>
+        </form>
+        <div id="bookOut" class="out" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="process" class="card wide">
+      <h2 class="center" data-i18n="proc_title">ऑनलाइन परामर्श प्रक्रिया</h2>
+      <ol id="steps" class="steps"></ol>
+    </section>
+
+    <section id="ai" class="wide">
+      <h2 class="center" data-i18n="ai_title">निःशुल्क AI सहायक</h2>
+      <p class="center hint" data-i18n="ai_sub">Google Gemini संचालित सामान्य मार्गदर्शन। यह स्वचालित (AI) है; व्यक्तिगत व विस्तृत विश्लेषण के लिए ज्योतिषाचार्य से परामर्श लें।</p>
+
+      <div id="birth" class="card wide">
+        <h3 data-i18n="birth_title">आपका जन्म-विवरण <small data-i18n="optional">(वैकल्पिक)</small></h3>
+        <div class="grid4">
+          <label><span data-i18n="f_name">नाम</span><input id="bName" autocomplete="name" maxlength="60"></label>
+          <label><span data-i18n="f_date">जन्म तिथि</span><input id="bDate" type="date"></label>
+          <label><span data-i18n="f_time">जन्म समय (स्थानीय)</span><input id="bTime" type="time"></label>
+          <label><span data-i18n="f_place">जन्म स्थान (शहर, देश)</span><input id="bPlace" maxlength="80"></label>
+        </div>
+        <p class="hint" data-i18n="birth_hint">यह जानकारी केवल AI के उत्तर के लिए उपयोग होती है और सहेजी नहीं जाती।</p>
+      </div>
+
+      <div id="rashifal" class="card wide">
+        <h3 data-i18n="rashifal_title">आज का राशिफल</h3>
+        <div id="signs" class="signs" role="radiogroup" aria-label="Zodiac sign"></div>
+        <div id="rashifalOut" class="out" aria-live="polite"></div>
+      </div>
+
+      <div id="chat" class="card wide">
+        <h3 data-i18n="chat_title">AI से पूछें</h3>
+        <div id="chatLog" class="chat-log" aria-live="polite"></div>
+        <div class="chips" id="chatChips"></div>
+        <form id="chatForm" class="row">
+          <input id="chatInput" maxlength="1000" autocomplete="off" data-i18n-ph="chat_ph" placeholder="अपना प्रश्न लिखें…">
+          <button class="btn primary" data-i18n="send">भेजें</button>
+        </form>
+      </div>
+
+      <div id="upay" class="card wide">
+        <h3 data-i18n="upay_title">उपाय खोजक</h3>
+        <form id="upayForm">
+          <textarea id="upayText" rows="3" maxlength="1000" data-i18n-ph="upay_ph" placeholder="अपनी समस्या लिखें…"></textarea>
+          <button class="btn primary" data-i18n="upay_btn">उपाय बताइए</button>
+        </form>
+        <div id="upayOut" class="out" aria-live="polite"></div>
+      </div>
+
+      <div id="palm" class="card wide">
+        <h3 data-i18n="palm_title">हस्तरेखा पाठन</h3>
+        <p class="hint" data-i18n="palm_hint">हथेली की साफ़, रोशनी वाली तस्वीर अपलोड करें।</p>
+        <form id="palmForm" class="row wrap">
+          <select id="palmHand"><option value="right" data-i18n="right">दायाँ हाथ</option><option value="left" data-i18n="left">बायाँ हाथ</option></select>
+          <input id="palmFile" type="file" accept="image/jpeg,image/png,image/webp" required>
+          <button class="btn primary" data-i18n="palm_btn">पढ़ें</button>
+        </form>
+        <img id="palmPreview" class="preview" alt="" hidden>
+        <div id="palmOut" class="out pre" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="faq" class="wide">
+      <h2 class="center" data-i18n="faq_title">अक्सर पूछे जाने वाले प्रश्न</h2>
+      <div id="faqList" class="faq"></div>
+    </section>
+
+    <section id="contact" class="card wide">
+      <h2 data-i18n="contact_title">संपर्क</h2>
+      <div class="grid3">
+        <div><b data-i18n="addr_label">पता</b><p data-i18n="addr_val">पटेल नगर, लखीमपुर खीरी, उत्तर प्रदेश।</p></div>
+        <div><b data-i18n="time_label">समय</b><p data-i18n="time_val">प्रातः 11 बजे से रात्रि 11 बजे तक।</p></div>
+        <div><b data-i18n="phone_label">संपर्क नंबर</b>
+          <p><a class="tel" href="tel:+919839806708">9839806708</a><br><a class="tel" href="tel:+919839806758">9839806758</a></p></div>
+      </div>
+      <div class="row wrap social">
+        <a class="btn primary" id="contactWa" href="#" target="_blank" rel="noopener" data-i18n="wa_btn">WhatsApp पर संदेश भेजें</a>
+        <span class="tag">Facebook</span><span class="tag">Instagram</span><span class="tag">YouTube</span><span class="tag">WhatsApp Business</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p data-i18n="disclaimer">⚠️ ज्योतिष मार्गदर्शन हेतु है, चिकित्सा, क़ानूनी या वित्तीय सलाह का विकल्प नहीं। परिणामों की गारंटी नहीं दी जाती। AI उत्तरों में त्रुटि हो सकती है।</p>
+    <p>© <span id="year"></span> <span data-i18n="brand">निवारण ज्योतिष केंद्र</span></p>
+  </footer>
+
+  <a id="floatWa" class="float-wa" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+  <script src="app.js" type="module"></script>
+</body>
+</html>
