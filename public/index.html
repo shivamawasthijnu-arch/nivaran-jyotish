@@ -43,7 +43,7 @@
       <ul class="trust">
         <li><b>12+</b> <span data-i18n="t_years">वर्षों का अनुभव</span></li>
         <li><b>M.A.</b> <span data-i18n="t_deg">ज्योतिष</span></li>
-        <li><b>11</b> <span data-i18n="t_serv">सेवाएँ</span></li>
+        <li><b>🏛️ MSME</b> <span data-i18n="t_msme">पंजीकृत केंद्र</span></li>
         <li><b>🌍</b> <span data-i18n="t_world">भारत व विदेश</span></li>
       </ul>
     </section>
@@ -58,6 +58,7 @@
             <li><b data-i18n="q_label">योग्यता:</b> <span data-i18n="q_val">एम.ए. ज्योतिष एवं ज्योतिष संबंधी डिप्लोमा प्रमाणपत्र।</span></li>
             <li><b data-i18n="e_label">अनुभव:</b> <span data-i18n="e_val">12 वर्षों से अधिक।</span></li>
             <li><b data-i18n="s_label">विशेषता:</b> <span data-i18n="s_val">वैदिक ज्योतिष पर आधारित विस्तृत कुंडली विश्लेषण, अनुभवी मार्गदर्शन एवं समस्या के अनुसार व्यावहारिक ज्योतिषीय उपाय।</span></li>
+            <li><b data-i18n="reg_label">पंजीकरण (भारत सरकार MSME):</b> <span class="reg-badge">UDYAM-UP-48-0052484</span></li>
           </ul>
         </div>
       </div>
@@ -71,6 +72,9 @@
     <section id="fees" class="wide">
       <h2 class="center" data-i18n="fees_title">परामर्श शुल्क</h2>
       <p class="center hint" data-i18n="fees_sub">एक बार का शुल्क, कोई सब्सक्रिप्शन नहीं। कार्ड / UPI / नेटबैंकिंग से सुरक्षित भुगतान।</p>
+      <div class="pay-badges" aria-label="Accepted payment methods">
+        <span>UPI</span><span>Google Pay</span><span>PhonePe</span><span>Paytm</span><span>Visa / Mastercard</span><span>International Cards</span>
+      </div>
       <div id="plans" class="plans"></div>
       <p id="payNote" class="center hint"></p>
 
@@ -160,10 +164,11 @@
     <section id="contact" class="card wide">
       <h2 data-i18n="contact_title">संपर्क</h2>
       <div class="grid3">
-        <div><b data-i18n="addr_label">पता</b><p data-i18n="addr_val">पटेल नगर, लखीमपुर खीरी, उत्तर प्रदेश।</p></div>
-        <div><b data-i18n="time_label">समय</b><p data-i18n="time_val">प्रातः 11 बजे से रात्रि 11 बजे तक।</p></div>
-        <div><b data-i18n="phone_label">संपर्क नंबर</b>
-          <p><a class="tel" href="tel:+919839806708">9839806708</a><br><a class="tel" href="tel:+919839806758">9839806758</a></p></div>
+        <div><b data-i18n="addr_label">पता</b><p data-i18n="addr_val">32, पटेल नगर, राजपुर रोड, महाराज नगर, लखीमपुर खीरी, उत्तर प्रदेश – 262701</p></div>
+        <div><b data-i18n="time_label">समय</b><p data-i18n="time_val">प्रातः 11 बजे से रात्रि 11 बजे तक।</p>
+          <p class="hint"><b data-i18n="reg_short">उद्यम पंजीकरण (MSME):</b> UDYAM-UP-48-0052484</p></div>
+        <div><b data-i18n="phone_label">संपर्क नंबर व ईमेल</b>
+          <p><a class="tel" href="tel:+919839806708">9839806708</a><br><a class="tel" href="tel:+919839806758">9839806758</a><br><a class="mail-link" href="mailto:vivekm240@gmail.com">vivekm240@gmail.com</a></p></div>
       </div>
       <div class="row wrap social">
         <a class="btn primary" id="contactWa" href="#" target="_blank" rel="noopener" data-i18n="wa_btn">WhatsApp पर संदेश भेजें</a>
@@ -174,10 +179,46 @@
 
   <footer>
     <p data-i18n="disclaimer">⚠️ ज्योतिष मार्गदर्शन हेतु है, चिकित्सा, क़ानूनी या वित्तीय सलाह का विकल्प नहीं। परिणामों की गारंटी नहीं दी जाती। AI उत्तरों में त्रुटि हो सकती है।</p>
-    <p>© <span id="year"></span> <span data-i18n="brand">निवारण ज्योतिष केंद्र</span></p>
+    <p>© <span id="year"></span> <span data-i18n="brand">निवारण ज्योतिष केंद्र</span> · <span data-i18n="footer_reg">भारत सरकार MSME पंजीकृत (UDYAM-UP-48-0052484)</span></p>
   </footer>
 
-  <a id="floatWa" class="float-wa" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+  <!-- भुगतान विकल्प मोडल (जब Razorpay keys सेट न हों या UPI चुनें) -->
+  <div id="payModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="payModalTitle">
+    <div class="modal-card">
+      <button id="payClose" class="icon-btn" type="button" aria-label="Close">✕</button>
+      <h3 id="payModalTitle"></h3>
+      <p id="payModalAmount" class="price"></p>
+      <div id="payModalBody"></div>
+    </div>
+  </div>
+
+  <!-- फ़्लोटिंग AI चैटबॉट -->
+  <div class="fab-stack">
+    <button id="botBtn" class="float-bot" type="button" aria-label="AI Chatbot" aria-expanded="false">
+      <span>🔮</span><span class="bot-label" data-i18n="bot_btn">AI चैटबॉट</span>
+    </button>
+    <a id="floatWa" class="float-wa" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+  </div>
+
+  <aside id="botWin" class="bot-win" hidden aria-label="AI Chatbot">
+    <header class="bot-head">
+      <div>
+        <strong data-i18n="bot_title">🔮 निवारण AI चैटबॉट</strong>
+        <small data-i18n="bot_sub">24×7 वैदिक ज्योतिष एवं केंद्र सहायक</small>
+      </div>
+      <div class="bot-actions">
+        <button id="botClear" class="icon-btn" type="button" title="Clear">🗑️</button>
+        <button id="botClose" class="icon-btn" type="button" aria-label="Close">✕</button>
+      </div>
+    </header>
+    <div id="botLog" class="bot-log" aria-live="polite"></div>
+    <div id="botChips" class="bot-chips"></div>
+    <form id="botForm" class="bot-form">
+      <input id="botInput" maxlength="1000" autocomplete="off" data-i18n-ph="chat_ph" placeholder="अपना प्रश्न लिखें…">
+      <button class="btn primary" data-i18n="send">भेजें</button>
+    </form>
+  </aside>
+
   <script src="app.js" type="module"></script>
 </body>
 </html>

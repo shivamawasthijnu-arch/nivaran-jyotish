@@ -54,12 +54,20 @@ const T = {
     hero_eyebrow: 'वैदिक ज्योतिष · भारत व विदेश में ऑनलाइन परामर्श', hero_title: 'निवारण ज्योतिष केंद्र',
     hero_sub: 'अनुभवी मार्गदर्शन, विस्तृत कुंडली विश्लेषण और आपकी समस्या के अनुसार व्यावहारिक ज्योतिषीय उपाय।',
     hero_cta1: 'परामर्श बुक करें', hero_cta2: 'WhatsApp पर संपर्क करें',
-    t_years: 'वर्षों का अनुभव', t_deg: 'ज्योतिष', t_serv: 'सेवाएँ', t_world: 'भारत व विदेश',
+    t_years: 'वर्षों का अनुभव', t_deg: 'ज्योतिष', t_msme: 'पंजीकृत केंद्र', t_world: 'भारत व विदेश',
     about_title: 'संस्थापक एवं मुख्य ज्योतिषाचार्य', founder: 'विवेक मिश्रा',
     q_label: 'योग्यता:', q_val: 'एम.ए. ज्योतिष एवं ज्योतिष संबंधी डिप्लोमा प्रमाणपत्र।', e_label: 'अनुभव:', e_val: '12 वर्षों से अधिक।',
     s_label: 'विशेषता:', s_val: 'वैदिक ज्योतिष पर आधारित विस्तृत कुंडली विश्लेषण, अनुभवी मार्गदर्शन एवं समस्या के अनुसार व्यावहारिक ज्योतिषीय उपाय।',
+    reg_label: 'पंजीकरण (भारत सरकार MSME):', reg_short: 'उद्यम पंजीकरण (MSME):', footer_reg: 'भारत सरकार MSME पंजीकृत (UDYAM-UP-48-0052484)',
     serv_title: 'प्रमुख सेवाएँ', fees_title: 'परामर्श शुल्क', fees_sub: 'एक बार का शुल्क, कोई सब्सक्रिप्शन नहीं। कार्ड / UPI / नेटबैंकिंग से सुरक्षित भुगतान।',
-    buy: 'भुगतान करके बुक करें', wa_book: 'WhatsApp से बुक करें', popular: 'सर्वाधिक चुना गया',
+    buy: 'ऑनलाइन भुगतान करें', wa_book: 'WhatsApp से बुक करें', popular: 'सर्वाधिक चुना गया',
+    bot_btn: 'AI चैटबॉट', bot_title: '🔮 निवारण AI चैटबॉट', bot_sub: '24×7 वैदिक ज्योतिष एवं केंद्र सहायक',
+    bot_hello: 'नमस्ते 🙏 मैं निवारण ज्योतिष केंद्र का AI चैटबॉट हूँ। आप परामर्श शुल्क, समय, या किसी भी ज्योतिष प्रश्न के बारे में पूछ सकते हैं।',
+    bchip1: 'परामर्श शुल्क क्या है?', bchip2: 'समय व संपर्क नंबर', bchip3: 'करियर के उपाय', bchip4: 'विवाह योग उपाय',
+    pay_upi_btn: 'UPI ऐप से भुगतान करें (GPay / PhonePe)', pay_copy_upi: 'UPI ID कॉपी करें', pay_copied: 'UPI ID कॉपी हो गई!',
+    pay_upi_hint: 'भुगतान के बाद रसीद का स्क्रीनशॉट नीचे WhatsApp पर भेजें और अपना जन्म विवरण दें।',
+    pay_wa_confirm: 'WhatsApp पर भुगतान व बुकिंग पूरा करें',
+    pay_modal_note: 'ऑनलाइन कार्ड / UPI गेटवे (Razorpay) सक्रिय करने के लिए सर्वर में RAZORPAY_KEY_ID व SECRET जोड़ें, या तुरंत UPI भुगतान के लिए UPI_ID जोड़ें। अभी आप नीचे सीधे WhatsApp पर पेमेंट लिंक प्राप्त कर सकते हैं।',
     book_title: 'भुगतान सफल! अपना जन्म विवरण भेजें', f_name: 'नाम', f_gender: 'लिंग', sel: 'चुनें', male: 'पुरुष', female: 'महिला', other: 'अन्य',
     f_phone: 'मोबाइल / WhatsApp नंबर', f_date: 'जन्म तिथि', f_time: 'जन्म समय (स्थानीय)', f_place: 'जन्म स्थान (शहर, देश)', f_email: 'ईमेल (वैकल्पिक)',
     f_topics: 'किन विषयों पर जानना चाहते हैं?', topics_ph: 'जैसे: विवाह, करियर', f_question: 'आपका प्रश्न / समस्या', f_address: 'डाक का पता (हस्तलिखित कुंडली भेजने हेतु)',
@@ -74,8 +82,8 @@ const T = {
     chip1: 'मेरे करियर के बारे में बताइए', chip2: 'शनि की साढ़ेसाती के सरल उपाय', chip3: 'विवाह के लिए शुभ समय कब है?',
     upay_title: 'उपाय खोजक', upay_ph: 'अपनी समस्या लिखें, जैसे: नौकरी में रुकावट, विवाह में देरी, मानसिक तनाव…', upay_btn: 'उपाय बताइए',
     palm_title: 'हस्तरेखा पाठन', palm_hint: 'हथेली की साफ़, रोशनी वाली तस्वीर अपलोड करें।', right: 'दायाँ हाथ', left: 'बायाँ हाथ', palm_btn: 'पढ़ें',
-    contact_title: 'संपर्क', addr_label: 'पता', addr_val: 'पटेल नगर, लखीमपुर खीरी, उत्तर प्रदेश।', time_label: 'समय', time_val: 'प्रातः 11 बजे से रात्रि 11 बजे तक।',
-    phone_label: 'संपर्क नंबर', wa_btn: 'WhatsApp पर संदेश भेजें',
+    contact_title: 'संपर्क', addr_label: 'पता', addr_val: '32, पटेल नगर, राजपुर रोड, महाराज नगर, लखीमपुर खीरी, उत्तर प्रदेश – 262701', time_label: 'समय', time_val: 'प्रातः 11 बजे से रात्रि 11 बजे तक।',
+    phone_label: 'संपर्क नंबर व ईमेल', wa_btn: 'WhatsApp पर संदेश भेजें',
     pay_cancel: 'भुगतान रद्द हुआ।', loading: 'कृपया प्रतीक्षा करें…', error: 'कुछ गड़बड़ हुई। कृपया फिर प्रयास करें।',
     disclaimer: '⚠️ ज्योतिष मार्गदर्शन हेतु है, चिकित्सा, क़ानूनी या वित्तीय सलाह का विकल्प नहीं। परिणामों की गारंटी नहीं दी जाती। AI उत्तरों में त्रुटि हो सकती है।',
     k_career: 'करियर', k_love: 'प्रेम', k_health: 'स्वास्थ्य', k_finance: 'धन', k_color: 'शुभ रंग', k_number: 'शुभ अंक', k_mantra: 'मंत्र', k_upay: 'आज का उपाय',
@@ -88,12 +96,20 @@ const T = {
     hero_eyebrow: 'Vedic Astrology · Online consultation for India & abroad', hero_title: 'Nivaran Jyotish Kendra',
     hero_sub: 'Experienced guidance, detailed birth-chart analysis and practical astrological remedies tailored to your concern.',
     hero_cta1: 'Book a consultation', hero_cta2: 'Contact on WhatsApp',
-    t_years: 'years of experience', t_deg: 'Astrology', t_serv: 'services', t_world: 'India & abroad',
+    t_years: 'years of experience', t_deg: 'Astrology', t_msme: 'Registered Kendra', t_world: 'India & abroad',
     about_title: 'Founder & Chief Astrologer', founder: 'Vivek Mishra',
     q_label: 'Qualification:', q_val: 'M.A. in Astrology and a diploma certificate in astrology.', e_label: 'Experience:', e_val: 'More than 12 years.',
     s_label: 'Speciality:', s_val: 'Detailed birth-chart analysis based on Vedic astrology, experienced guidance and practical astrological remedies suited to your problem.',
+    reg_label: 'Govt. of India MSME Reg.:', reg_short: 'Udyam Registration (MSME):', footer_reg: 'Govt. of India MSME Registered (UDYAM-UP-48-0052484)',
     serv_title: 'Our Services', fees_title: 'Consultation Fees', fees_sub: 'One-time fee, no subscription. Secure payment by card / UPI / net banking.',
-    buy: 'Pay & book', wa_book: 'Book via WhatsApp', popular: 'Most chosen',
+    buy: 'Pay Online', wa_book: 'Book via WhatsApp', popular: 'Most chosen',
+    bot_btn: 'AI Chatbot', bot_title: '🔮 Nivaran AI Chatbot', bot_sub: '24×7 Vedic Astrology & Kendra Assistant',
+    bot_hello: 'Namaste 🙏 I am the Nivaran Jyotish Kendra AI Chatbot. Ask me about consultation fees, timings, or general Vedic astrology guidance.',
+    bchip1: 'Consultation fees?', bchip2: 'Timings & contact', bchip3: 'Career remedies', bchip4: 'Marriage remedies',
+    pay_upi_btn: 'Pay via UPI App (GPay / PhonePe)', pay_copy_upi: 'Copy UPI ID', pay_copied: 'UPI ID copied!',
+    pay_upi_hint: 'After paying, share the payment screenshot and your birth details on WhatsApp below.',
+    pay_wa_confirm: 'Complete payment & booking on WhatsApp',
+    pay_modal_note: 'To enable instant Card/UPI checkout (Razorpay), add RAZORPAY_KEY_ID & SECRET in Render Environment, or add UPI_ID for direct UPI pay. Right now you can request a payment link directly on WhatsApp below.',
     book_title: 'Payment successful! Send your birth details', f_name: 'Name', f_gender: 'Gender', sel: 'Select', male: 'Male', female: 'Female', other: 'Other',
     f_phone: 'Mobile / WhatsApp number', f_date: 'Date of birth', f_time: 'Time of birth (local)', f_place: 'Place of birth (city, country)', f_email: 'Email (optional)',
     f_topics: 'Which topics do you want to know about?', topics_ph: 'e.g. marriage, career', f_question: 'Your question / concern', f_address: 'Postal address (to send the handwritten chart)',
@@ -108,8 +124,8 @@ const T = {
     chip1: 'Tell me about my career', chip2: 'Simple remedies for Saturn’s Sade Sati', chip3: 'When is a good time for marriage?',
     upay_title: 'Remedy Finder', upay_ph: 'Describe your problem, e.g. career obstacles, delayed marriage, stress…', upay_btn: 'Suggest remedies',
     palm_title: 'Palm Reading', palm_hint: 'Upload a clear, well-lit photo of your palm.', right: 'Right hand', left: 'Left hand', palm_btn: 'Read',
-    contact_title: 'Contact', addr_label: 'Address', addr_val: 'Patel Nagar, Lakhimpur Kheri, Uttar Pradesh, India.', time_label: 'Timings', time_val: '11:00 AM to 11:00 PM (IST).',
-    phone_label: 'Phone numbers', wa_btn: 'Message on WhatsApp',
+    contact_title: 'Contact', addr_label: 'Address', addr_val: '32, Patel Nagar, Rajapur Road, Maharaj Nagar, Lakhimpur Kheri, Uttar Pradesh – 262701, India.', time_label: 'Timings', time_val: '11:00 AM to 11:00 PM (IST).',
+    phone_label: 'Phone & Email', wa_btn: 'Message on WhatsApp',
     pay_cancel: 'Payment cancelled.', loading: 'Please wait…', error: 'Something went wrong. Please try again.',
     disclaimer: '⚠️ Astrology is for guidance only and is not a substitute for medical, legal or financial advice. No results are guaranteed. AI answers may contain errors.',
     k_career: 'Career', k_love: 'Love', k_health: 'Health', k_finance: 'Finance', k_color: 'Lucky colour', k_number: 'Lucky number', k_mantra: 'Mantra', k_upay: 'Remedy for today',
@@ -125,6 +141,7 @@ let lang = localStorage.getItem('lang') || (isIndia ? 'hi' : 'en');
 const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
 let config = { paymentsEnabled: false, products: {} };
 let chatHistory = [];
+let botHistory = [];
 let selectedSign = null;
 let paid = JSON.parse(localStorage.getItem('paid') || 'null'); // {token, product}
 const t = (k) => T[lang][k] ?? k;
@@ -167,20 +184,22 @@ function applyLang() {
   renderPlans();
   renderSigns();
   renderChips();
+  renderBotChips();
   if (!selectedSign) $('#rashifalOut').replaceChildren(el('p', { class: 'hint' }, t('pick_sign')));
   if (!chatHistory.length) $('#chatLog').replaceChildren(el('div', { class: 'msg model' }, t('chat_hello')));
+  if (!botHistory.length) $('#botLog').replaceChildren(el('div', { class: 'msg model' }, t('bot_hello')));
 }
 
 function renderPlans() {
   $('#plans').replaceChildren(...PLANS.map((p) => {
     const name = p[lang];
     const buy = el('button', { class: 'btn primary', type: 'button' }, t('buy'));
-    buy.addEventListener('click', () => buyPlan(p, buy));
+    buy.addEventListener('click', () => (config.paymentsEnabled ? buyPlan(p, buy) : openPayModal(p)));
     const wa = el('a', { class: 'btn ghost', href: waLink(T[lang].wa_plan(name, p.price)), target: '_blank', rel: 'noopener' }, t('wa_book'));
     return el('article', { class: `card plan${p.featured ? ' featured' : ''}` },
       p.featured ? el('span', { class: 'badge' }, t('popular')) : '',
       el('h3', {}, name), el('p', { class: 'price' }, rupees(p.price)), el('p', { class: 'plan-desc' }, p[lang === 'hi' ? 'dhi' : 'den']),
-      config.paymentsEnabled ? buy : '', wa);
+      buy, wa);
   }));
 }
 
@@ -350,6 +369,93 @@ $('#consultForm').addEventListener('submit', async (ev) => {
     box.replaceChildren(el('p', {}, t('booked')), el('p', {}, el('b', {}, `${t('booking_id')}: `), r.id),
       el('a', { class: 'btn primary', href: waLink(summary), target: '_blank', rel: 'noopener' }, t('wa_send')));
   } catch (e) { showError(box, e); btn.disabled = false; }
+});
+
+// ---------- भुगतान विकल्प मोडल (UPI / WhatsApp) ----------
+function openPayModal(plan) {
+  $('#payModalTitle').textContent = plan[lang];
+  $('#payModalAmount').textContent = rupees(plan.price);
+  const body = $('#payModalBody');
+  const waHref = waLink(T[lang].wa_plan(plan[lang], plan.price));
+  if (config.upiId) {
+    const upiHref = `upi://pay?pa=${encodeURIComponent(config.upiId)}&pn=${encodeURIComponent('Nivaran Jyotish Kendra')}&am=${plan.price}&cu=INR&tn=${encodeURIComponent(plan.en)}`;
+    const copyBtn = el('button', { class: 'btn ghost', type: 'button' }, `${t('pay_copy_upi')}: ${config.upiId}`);
+    copyBtn.addEventListener('click', () => { navigator.clipboard?.writeText(config.upiId); copyBtn.textContent = t('pay_copied'); });
+    body.replaceChildren(
+      el('a', { class: 'btn primary block', href: upiHref }, t('pay_upi_btn')),
+      copyBtn,
+      el('p', { class: 'hint' }, t('pay_upi_hint')),
+      el('a', { class: 'btn ghost block', href: waHref, target: '_blank', rel: 'noopener' }, t('pay_wa_confirm')),
+    );
+  } else {
+    body.replaceChildren(
+      el('p', { class: 'hint' }, t('pay_modal_note')),
+      el('a', { class: 'btn primary block', href: waHref, target: '_blank', rel: 'noopener' }, t('pay_wa_confirm')),
+    );
+  }
+  $('#payModal').hidden = false;
+}
+$('#payClose').addEventListener('click', () => { $('#payModal').hidden = true; });
+$('#payModal').addEventListener('click', (e) => { if (e.target.id === 'payModal') $('#payModal').hidden = true; });
+
+// ---------- फ़्लोटिंग AI चैटबॉट ----------
+function renderBotChips() {
+  $('#botChips').replaceChildren(...['bchip1', 'bchip2', 'bchip3', 'bchip4'].map((k) => {
+    const c = el('button', { class: 'chip', type: 'button' }, t(k));
+    c.addEventListener('click', () => { $('#botInput').value = t(k); $('#botForm').requestSubmit(); });
+    return c;
+  }));
+}
+
+function toggleBot(open) {
+  const win = $('#botWin');
+  const show = open === undefined ? win.hidden : open;
+  win.hidden = !show;
+  $('#botBtn').setAttribute('aria-expanded', String(show));
+  if (show) $('#botInput').focus();
+}
+$('#botBtn').addEventListener('click', () => toggleBot());
+$('#botClose').addEventListener('click', () => toggleBot(false));
+$('#botClear').addEventListener('click', () => {
+  botHistory = [];
+  $('#botLog').replaceChildren(el('div', { class: 'msg model' }, t('bot_hello')));
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') { $('#payModal').hidden = true; toggleBot(false); }
+});
+
+$('#botForm').addEventListener('submit', async (ev) => {
+  ev.preventDefault();
+  const input = $('#botInput');
+  const text = input.value.trim();
+  if (!text) return;
+  input.value = '';
+  const log = $('#botLog');
+  if (!botHistory.length) log.replaceChildren();
+  botHistory.push({ role: 'user', text });
+  log.append(el('div', { class: 'msg user' }, text));
+  const bubble = el('div', { class: 'msg model' }, '…');
+  log.append(bubble);
+  log.scrollTop = log.scrollHeight;
+  const btn = $('#botForm button'); btn.disabled = true;
+  try {
+    const res = await fetch('/api/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: botHistory, birth: birth(), lang }) });
+    if (!res.ok) throw new Error((await res.json().catch(() => ({}))).error || t('error'));
+    const reader = res.body.getReader();
+    const dec = new TextDecoder();
+    let full = '';
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      full += dec.decode(value, { stream: true });
+      bubble.textContent = full;
+      log.scrollTop = log.scrollHeight;
+    }
+    botHistory.push({ role: 'model', text: full });
+  } catch (e) {
+    bubble.textContent = e.message;
+    botHistory.pop();
+  } finally { btn.disabled = false; }
 });
 
 // ---------- आरंभ ----------
